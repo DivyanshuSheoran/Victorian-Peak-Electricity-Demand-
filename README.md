@@ -17,7 +17,6 @@ information.
 
 - `task1_analysis.ipynb` — full analysis, runnable top to bottom
 - `data/` — Bureau of Meteorology source files
-- `figures/` — generated plots and results tables
 
 ## Running it
 
